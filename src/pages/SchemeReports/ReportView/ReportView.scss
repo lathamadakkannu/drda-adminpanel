@@ -1,0 +1,28 @@
+.transaction-images {
+    margin-top: 20px;
+  
+    // Style for a single image
+    .single-image {
+      width: 50%;
+      height: auto;
+      border-radius: 8px;
+      object-fit: cover;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+  
+    // Style for multiple images as a gallery
+    .image-gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+  
+      .gallery-image {
+        width: calc(33.333% - 10px); // Adjust to fit 3 images per row with space between
+        height: auto;
+        border-radius: 8px;
+        object-fit: cover;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      }
+    }
+  }
+  

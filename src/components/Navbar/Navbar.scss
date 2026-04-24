@@ -1,0 +1,100 @@
+.navbar-container {
+  background-color: var(--color-navbar-background);
+  display: flex;
+  padding: 16px;
+  align-items: center;
+  justify-content: end; // Default justify-content
+  box-shadow: var(--details-box-shadow);
+  .navbar-head {
+    h4 {
+      display: none; // Hide by default
+      font-size: 1.2rem;
+      font-weight: bold;
+      margin-left: 40px;
+      color: var(--color-navbar-text);
+    }
+  }
+
+  .navbar-details {
+    display: flex;
+    align-items: center;
+    
+    .navbar-icon {
+     
+      color: var(--color-icon); 
+      padding: 6px;
+      margin: 0 4px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .navbar-profile {
+      margin: 0px 4px;
+      display: flex;
+      border: 2px solid var(--color-primary); 
+      border-radius: 10px;
+      align-items: center;
+padding: 0 10px;
+      img {
+        width: 20%;
+        border-radius: 50%;
+      }
+
+      .profile-details {
+        margin-left: 8px;
+
+        h5 {
+          font-size: 1rem;
+          padding: 1px;
+          color: var(--color-navbar-text);
+        }
+
+        p {
+          color: var(--color-profile-text); 
+          font-size: 12px;
+          padding: 1px;
+        }
+      }
+
+      svg {
+        font-size: 20px;
+      }
+    }
+  }
+}
+
+@media (max-width: 599px) {
+  .navbar-container {
+    justify-content: space-between; // Use space-between in responsive mode
+    width: 100%;
+  }
+
+  .navbar-head {
+    h4 {
+      display: block !important; // Show in responsive mode
+    }
+  }
+
+  .nav {
+    flex-direction: column;
+    align-items: flex-start;
+
+    .menuIcon {
+      display: block; // Ensure menu icon is shown
+    }
+  }
+}
+
+@media (min-width: 600px) and (max-width: 1023px) {
+  .nav {
+    padding: 0.625rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .menuIcon {
+    display: none; // Hide menu icon in full screen
+  }
+}

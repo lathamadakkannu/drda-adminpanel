@@ -1,0 +1,59 @@
+  
+  .HabitationBulkUplod {
+    .HabitationBulkUplod-container {
+      .HabitationBulkUplod-head {
+        display: flex;
+        justify-content: space-between;
+        padding: 20px 10px;
+      }
+      
+      .HabitationBulkUplod-content {
+        .drop-box {
+          background-color: var(--color-BulkUpload-background); 
+          text-align: center;
+          width: 100%;
+          padding: 50px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          border: 2px dashed var(--color-BulkUpload-border);
+          border-radius: 10px;
+  
+          .upload-box {
+            text-align: justify;
+            gap: 20px;
+  
+            .video-pre {
+              width: calc(40% - 20px);
+              border-radius: 10px;
+              margin: 10px 0;
+  
+              video {
+                width: 100%;
+              }
+            }
+          }
+  
+          .pre {
+            svg {
+              font-size: 60px;
+              color: var(--color-icon); 
+            }
+  
+            button {
+              color: var(--color-upload-button); 
+              border: none;
+              cursor: pointer;
+              background-color: var(--color-BulkUpload-background); 
+            }
+  
+            p {
+              font-size: 24px;
+              color: var(--color-upload-text); 
+            }
+          }
+        }
+      }
+    }
+  }
+  

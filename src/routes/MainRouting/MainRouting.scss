@@ -1,0 +1,102 @@
+  
+  .app {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+  
+    .topnav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 60px; 
+      background-color: var(--color-bg-topnav); 
+      display: flex;
+      align-items: center;
+      padding: 0 20px; 
+      z-index: 1000; 
+      color: var(--color-text-topnav); 
+  
+      .title {
+        font-size: 1.5rem; 
+      }
+  
+      .nav-links {
+        margin-left: auto;
+        display: flex;
+  
+        a {
+          color: var(--color-text-topnav);
+          text-decoration: none;
+          padding: 0 15px;
+          
+          &:hover {
+            text-decoration: underline;
+            color: var(--color-link-hover-topnav); 
+          }
+        }
+      }
+    }
+  
+    .sidenav {
+      position: fixed;  
+      left: 0;
+      height: calc(100vh - 60px);  
+      z-index: 999;
+      
+  
+      .sidenav-links {
+        display: flex;
+        flex-direction: column;
+        padding-left: 10px; 
+  
+        a {
+          padding: 10px 0;  
+          color: var(--color-text-sidenav); 
+          text-decoration: none;
+  
+          &:hover {
+            text-decoration: underline;
+            background-color: var(--color-bg-hover-sidenav);
+          }
+        }
+      }
+    }
+  
+    .main {
+      // height: 100vh;
+      .main-contents {
+        // background-color: var(--color-bg-main); 
+        padding: 1rem 1.5rem;
+        // height: calc(100vh - 60px);  
+        // 
+      }
+    }
+  }
+  @media screen and (min-width:300px) {
+    .main{
+        margin-left: 0px; 
+        width: 100%;
+    }
+
+}
+@media screen and (min-width: 600px) {
+    .sidenav {
+        width: 25%;
+    }
+    .main{
+        margin-left: 0%;  
+        width: 100%;
+        
+    }
+}
+@media screen and (min-width: 1024px) {
+    .sidenav {
+        width: 18%;
+    }
+    .main{
+        margin-left: 18%;  
+        width: 82%;
+    }
+
+}

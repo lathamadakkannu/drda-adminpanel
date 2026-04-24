@@ -1,0 +1,28 @@
+.reports {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    .loading,
+    .error {
+        text-align: center;
+        font-size: 16px;
+        font-weight: bold;
+    }
+
+    .error {
+        color: red;
+    }
+
+    .chartContainer {
+        width: 400px;
+        height:385px;
+
+        @media (max-width: 500px) {
+            width: 260px;
+            height: 370px;
+        }
+
+    }
+    
+}
